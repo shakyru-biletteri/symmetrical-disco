@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Әсел Құдалық – Қыз Ұзату Тойы</title>
+
+    <meta property="og:title" content="Әсел Құдалық – Қыз Ұзату Тойы">
+    <meta property="og:description" content="Сізді ақ дастарханымыздың қадірлі қонағы болуға шақырамыз! 🌸">
+    <meta property="og:image" content="1.png">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="envelope-overlay" id="envelopeOverlay">
+        <img id="envelopeImg" src="" alt="Конверт">
+        <div class="click-hint">Конвертті ашу үшін экранды басыңыз!</div>
+    </div>
+
+    <div class="music-player hidden" id="musicBtn">
+        <i class="fa-solid fa-compact-disc disc-icon"></i>
+        <audio id="bgMusic" loop></audio>
+    </div>
+
+    <div id="mainContent" class="hidden">
+        
+        <section class="media-section">
+            <video id="promoVideo" loop muted playsinline>
+                <source src="" type="video/mp4">
+            </video>
+        </section>
+
+        <section class="media-section text-overlay-container">
+            <img id="imgSection1" src="" alt="Шақыру">
+            
+            <div class="guest-overlay-box">
+                <div class="guest-title">Құрметті</div>
+                <div id="dynamicGuestName" class="guest-name">қонақтар!</div>
+            </div>
+        </section>
+
+        <section class="media-section">
+            <img id="imgSection2" src="" alt="Бағдарлама">
+        </section>
+
+        <div class="interactive-zone" id="interactiveZone">
+            
+            <section class="owners-section">
+                <p class="owners-title">Toй иелері:</p>
+                <p class="owners-names">Ерік – Айман</p>
+            </section>
+
+            <section class="form-section">
+                <div class="premium-card">
+                    <h2 class="gold-title">Мекенжай</h2>
+                    
+                    <div class="address-text">
+                        <i class="fa-solid fa-location-dot gold-icon"></i>
+                        <p style="margin: 0; font-size: 1.1rem; line-height: 1.6;">
+                            <strong>Талдықорған қаласы,</strong><br>
+                            Восточный шағын ауданы,<br>
+                            Сағадат Нұрмағамбетов көшесі, 14<br>
+                            <span style="font-size: 1.15rem; color: var(--gold); font-weight: bold;">"Той" мейрамханасы</span>
+                        </p>
+                    </div>
+
+                    <a href="https://2gis.kz/almaty/geo/70000001080674702" target="_blank" class="btn-gold-link" style="margin-top: 15px;">
+                        <i class="fa-solid fa-map-location-dot"></i> 2GIS навигаторымен ашу
+                    </a>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <div class="premium-card text-center">
+                    <h2 class="gold-title">Dress Code</h2>
+                    
+                    <div class="kazakh-ornament"></div>
+                    
+                    <div class="dress-code-content">
+                        <i class="fa-solid fa-shirt dress-icon"></i>
+                        <p class="dress-text">
+                            Құрметті қонақтар, тойымыздың сәнін келтіру үшін кешімізге 
+                            <strong style="color: var(--dark-gold);">ұлттық нақыштағы</strong> 
+                            немесе ұлттық элементтері бар киімдермен келуіңізді сұраймыз! 🌸
+                        </p>
+                    </div>
+                    
+                    <div class="kazakh-ornament bottom"></div>
+                </div>
+            </section>
+
+            <section class="timer-section">
+                <h2 class="gold-title">Тойдың басталуына:</h2>
+                <div class="timer-container">
+                    <div class="time-box"><span id="days">00</span><p>Күн</p></div>
+                    <div class="time-box"><span id="hours">00</span><p>Сағат</p></div>
+                    <div class="time-box"><span id="minutes">00</span><p>Мин</p></div>
+                    <div class="time-box"><span id="seconds">00</span><p>Сек</p></div>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <div class="premium-card">
+                    <h2 class="gold-title">Тойға қатысуыңызды растаңыз</h2>
+                    <form id="rsvpForm">
+                        <input type="text" id="rsvpName" placeholder="Аты-жөніңіз" required>
+                        <input type="tel" id="rsvpPhone" placeholder="Телефон нөміріңіз" required>
+                        <div class="radio-group">
+                            <label><input type="radio" name="attendance" value="Келемін" checked> Келемін</label>
+                            <label><input type="radio" name="attendance" value="Келе алмаймын"> Келе алмаймын</label>
+                        </div>
+                        <button type="submit" class="btn-gold">Жауапты жіберу</button>
+                    </form>
+                    <div id="rsvpSuccess" class="hidden success-msg">Жауабыңыз қабылданды, рақмет! ✨</div>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <div class="premium-card">
+                    <h2 class="gold-title">Ақ тілегіңіз</h2>
+                    <form id="wishForm">
+                        <input type="text" id="wishName" placeholder="Есіміңіз" required>
+                        <textarea id="wishText" placeholder="Әселге ақ тілегіңізді осы жерге жазыңыз..." required></textarea>
+                        <button type="submit" class="btn-gold">Тілек қалдыру</button>
+                    </form>
+                </div>
+
+                <div class="carousel-container">
+                    <button type="button" id="prevWishBtn" class="carousel-nav-btn prev">&#10094;</button>
+                    
+                    <div class="carousel-scroll-wrapper">
+                        <div id="carouselTrack" class="carousel-track">
+                            <div class="wish-item"><p>"Тілектер жүктелуде..."</p></div>
+                        </div>
+                    </div>
+                    
+                    <button type="button" id="nextWishBtn" class="carousel-nav-btn next">&#10095;</button>
+                </div>
+
+                <div id="carouselDots" class="carousel-dots"></div>
+            </section>
+
+            <footer class="footer">
+                <p>© 2026 Шақыру билеттері</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
